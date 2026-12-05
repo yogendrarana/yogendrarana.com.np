@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-import { cn } from "@/lib/utils";
 import { MY_DATA } from "@/config/data";
 import { Container } from "@/components/container";
 
@@ -9,8 +8,8 @@ export function Footer() {
 
     return (
         <footer>
-            <Container className="border-l border-r border-dashed overflow-hidden">
-                <div className="px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-dashed text-xs text-muted-foreground">
+            <Container className="border-l border-r border-dashed">
+                <div className="px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
                     <p>Keep coding, keep learning, keep building.</p>
 
                     <p className="text-center sm:text-right">
@@ -32,17 +31,6 @@ export function Footer() {
                         >
                             GitHub
                         </Link>
-                    </p>
-                </div>
-
-                <div className="py-6 px-4 flex justify-center items-center select-none">
-                    <p
-                        className={cn(
-                            "text-center text-3xl sm:text-5xl md:text-6xl font-bold tracking-tighter uppercase",
-                            "bg-clip-text text-transparent bg-linear-to-b from-foreground/25 to-foreground/5"
-                        )}
-                    >
-                        {MY_DATA.name}
                     </p>
                 </div>
             </Container>
