@@ -14,7 +14,7 @@ export default async function Home() {
     const initialData = await getGitHubContributions("yogendrarana", currentYear);
 
     return (
-        <div className="min-h-screen">
+        <div className="min-h-screen flex flex-col">
             <Header />
             <Hero />
             <GithubContribution initialData={initialData} />
